@@ -1,7 +1,7 @@
 Type: Package
 Package: actisomni
 Title: Create Sleep Measures of Actigraphy and Activity Analysis
-Version: 0.5.0
+Version: 0.6.0
 Authors@R: c(
     person(given = "John",
            family = "Muschelli",
@@ -25,20 +25,19 @@ Description: Estimates sleep from wrist accelerometry and epoch-level activity
 License: GPL-3
 Depends: R (>= 4.1.0)
 Suggests: testthat (>= 3.0.0), utils, covr, knitr, httr, rmarkdown,
-        data.table, reticulate, callr, GGIR, rlang, actimetrics,
-        actiread, rester
+        data.table, reticulate, callr, GGIR, rlang, actiread, rester
 Encoding: UTF-8
-Imports: actibase (>= 0.8.0), dplyr, lubridate, assertthat, tibble,
-        stats, asleep (>= 0.4.0), sleeper
+Imports: actibase (>= 0.10.0), dplyr, lubridate, assertthat, tibble,
+        stats, asleep (>= 0.5.0), sleeper
 Config/roxygen2/version: 8.1.1
 URL: https://github.com/jhuwit/actisomni,
         https://jhuwit.github.io/actisomni/
 BugReports: https://github.com/jhuwit/actisomni/issues
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-11-12 20:47:29 UTC; johnmuschelli
+Packaged: 2026-12-17 05:26:44 UTC; johnmuschelli
 Author: John Muschelli [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-6469-1750>)
 Maintainer: John Muschelli <muschellij2@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-13 09:10:46 UTC
+Date/Publication: 2026-12-17 05:50:16 UTC
